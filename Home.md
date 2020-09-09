@@ -22,7 +22,7 @@ Body request:
         "path_difficulty": [], 
         "info_equipment": ""
       }, 
-      "allRequiredParamsPresent": True, 
+      "allRequiredParamsPresent": "", 
       "fulfillmentText": "The service is not available.", 
       "fulfillmentMessages": [
          {
@@ -44,7 +44,7 @@ Body request:
                   "checkin": "", 
                   "checkin.original": "", 
                   "region": "", 
-                  "region.original': "", 
+                  "region.original": "", 
                   "poi_activity_to": "", 
                   "poi_activity_to.original": "", 
                   "path_number": "", 
@@ -73,7 +73,7 @@ Body request:
               "checkin": "", 
               "checkin.original": "", 
               "region": "", 
-              "region.original': "", 
+              "region.original": "", 
               "poi_activity_to": "", 
               "poi_activity_to.original": "", 
               "path_number": "", 
@@ -89,7 +89,7 @@ Body request:
             }
      }], 
      "intent": {"name": "projects/travelando-yeavpa/agent/intents/33f9f46a-1893-4e64-be1f-71fe5bb63888", "displayName": ""},   
-     "intentDetectionConfidence": 0.73475534, "languageCode": 'en'
+     "intentDetectionConfidence": 0.73475534, "languageCode": "en"
   }, 
   "originalDetectIntentRequest": {
       "source": "telegram", 
